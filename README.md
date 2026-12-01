@@ -39,5 +39,4 @@ AI를 활용해 생성·수정한 Tableau 워크북에서 발생할 수 있는 �
 
 ## Contact
 
-- Blog: [Tistory](https://chanjin23.tistory.com/)
 - Email: [chanjin23@naver.com](mailto:chanjin23@naver.com)
